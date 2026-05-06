@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hey there! 👋
 
-<!--
-**KARTHICK-3056/karthick-3056** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Karthick, a developer based in India.
 
-Here are some ideas to get you started:
+I build whatever I can imagine — if an idea pops into my head, chances are I'll ship it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've got a thing for modding apps, tinkering with things that say "don't touch", and occasionally making them better.
+
+
+
+### Tools & Tech
+
+- Python, C++
+- React, TypeScript, Tailwind
+- Next.js, Node.js, MongoDB, Firebase
+- I use VS Code, Antigravity, Git and whatever helps me move fast.
+
+### Fun Facts:
+
+- 🛠️ I design and build stuff — if it's interesting, I'll probably make it
+- 📲 Big fan of modding apps — terms of service are just suggestions, right?
+- 🚗 Car enthusiast who appreciates the beauty of a well-tuned engine
+- ✨ Anime - Attack on Titan is the GOAT, no debate
